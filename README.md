@@ -1,4 +1,8 @@
-# RemoteSL MkII Extended · v3.4
+# RemoteSL MkII Extended · v1.0
+
+[Download v1.0 / 下载安装包](https://github.com/plasticore/RemoteSL-MkII-Extended/releases/tag/v1.0) · [MIT License](LICENSE)
+
+First public release v1.0 uses script build v3.4. 首次公开发行版 v1.0 对应脚本内部版本 v3.4。
 
 [English user guide](docs/en.md) · [中文使用手册](docs/zh-CN.md) · [Live 13 接口研究](docs/StepSequencer.md)
 
